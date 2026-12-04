@@ -17,10 +17,16 @@ tapeouts:
   tag: tinytapeout/ttgf0p2/tt_um_algofoogle_raybox_zero
   branch: tapeout/tinytapeout/ttgf0p2/tt_um_algofoogle_raybox_zero
   page: https://app.tinytapeout.com/shuttles/ttgf0p2
-generated: '2026-10-17T23:04:46Z'
+generated: '2026-12-04T04:23:11Z'
 tooling: https://github.com/wafer-space/wafer.space-bench
 index: https://wafer-space-bench.github.io
 branches:
 - about
 - tapeout/tinytapeout/ttgf0p2/tt_um_algofoogle_raybox_zero
+- upstream/ll300d45boat
+- upstream/ll3012
+- upstream/ll303
+- upstream/ll305
+- upstream/ll306
+- upstream/ll307
 - upstream/main

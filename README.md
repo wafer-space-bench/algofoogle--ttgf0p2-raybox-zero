@@ -30,6 +30,12 @@ Branches currently in this repository:
 
 - `about`
 - `tapeout/tinytapeout/ttgf0p2/tt_um_algofoogle_raybox_zero`
+- `upstream/ll300d45boat`
+- `upstream/ll3012`
+- `upstream/ll303`
+- `upstream/ll305`
+- `upstream/ll306`
+- `upstream/ll307`
 - `upstream/main`
 
 This README is generated from [`bench.yaml`](bench.yaml); do not edit it by hand.
